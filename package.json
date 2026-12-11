@@ -89,7 +89,7 @@
     "mermaid": "^12.4.0",
     "mini-css-extract-plugin": "^2.10.2",
     "minisearch": "^7.2.0",
-    "motion": "^14.14.0",
+    "motion": "^15.0.1",
     "openai": "^7.62.0",
     "papaparse": "^5.7.1",
     "pdfjs-dist": "^6.5.438",
